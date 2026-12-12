@@ -20,11 +20,9 @@ I'm reviewing them one by one to:
 
 ## ⚙️ Toolbox
 
-**Structural analysis:** Robot Structural Analysis · ANSYS · IDEA StatiCa Connection
-
-**Code & data:** Python (pandas, NumPy, PyQt5) · Jupyter · SQLite · PostgreSQL · Excel
-
-**Focus:** steel design, connections, seismic and wind actions, FEM validation, automated calculation reports
+- **Structural analysis:** Robot Structural Analysis · ANSYS · IDEA StatiCa Connection
+- **Code & data:** Python (pandas, NumPy, PyQt5) · Jupyter · SQLite · PostgreSQL · Excel
+- **Focus:** steel design, connections, seismic and wind actions, FEM validation, automated calculation reports
 
 ## 📚 Background
 
