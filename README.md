@@ -2,7 +2,7 @@
 
 **Mechanical Engineer · Industrial steel structures · Engineering software in Python**
 
-20+ years designing and checking steel structures across research, engineering office and site management.
+30+ years designing and checking steel structures across research, engineering office and site management.
 
 I'm an engineer first, not a professional developer: I write the calculation tools my daily work needs, built on engineering judgement and design codes rather than on software for its own sake.
 I'm now reviewing and rebuilding them with Python and AI-assisted development, and sharing them in case they're useful to other engineers.
